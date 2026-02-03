@@ -11,6 +11,8 @@ import Login from "./components/Login";
 import Signup from "./components/Signup";
 import Logout from "./components/Logout";
 import Navbar from "./components/Navbar";
+import Checkout from "../src/components/Checkout";
+import Order from "./components/Order";
 
 const ScrollToTop = () => {
   const { pathname } = useLocation();
@@ -61,6 +63,8 @@ const App = () => {
         <Route path="/signup" element={<Signup />} />
         <Route path="/logout" element={<Logout />} />
         <Route path="*" element={<Navigate replace to="/" />} />
+        <Route path="/checkout" element={<Checkout />} />
+        <Route path="/order" element={<Order />} />
       </Routes>
     </CartProvider>
   );
